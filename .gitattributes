@@ -1,0 +1,4 @@
+*.dat -text -diff
+*.npz binary
+*.png binary
+*.pdf binary

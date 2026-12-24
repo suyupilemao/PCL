@@ -1,0 +1,16 @@
+.DS_Store
+.history/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.out
+*.log
+runs/
+cl/*/input.json
+cl/*/curr.dat
+cl/*/prop-rho-eq.dat*
+cl/*/out-*
+cl/*/time-*
+cl/*/input-*.json
